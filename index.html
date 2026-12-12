@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jojo’s Room</title>
+<style>html,body{height:100%;margin:0;background:#070707;color:#e9dcc0;font:16px/1.5 system-ui,sans-serif;display:grid;place-items:center;text-align:center}h1{font:600 42px Georgia,serif;color:#d9b44a;margin:0 0 8px}a{color:#f3d488}</style>
+<script>
+fetch('jojos-room.html',{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok)location.replace('jojos-room.html');else document.getElementById('m').style.display='block'}).catch(function(){document.getElementById('m').style.display='block'});
+</script></head>
+<body><div><h1>Jojo’s <i>Room</i></h1><p>Opening the studio…</p>
+<p id="m" style="display:none">The studio file isn’t uploaded yet. Add <b>jojos-room.html</b> to this repository, then reload.</p>
+<p><a href="jojos-room.html">Open the studio</a></p></div></body></html>
